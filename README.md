@@ -17,10 +17,10 @@ I love turning ideas into products using modern technologies and best practices.
 ## 🛠️ Tech Stack
 
 **Frontend:**  
-Next.js • React • TypeScript • TailwindCSS • Redux Toolkit • Expo  
+Next.js • React JS • React Native • TypeScript • TailwindCSS • Redux Toolkit
 
 **Backend:**  
-Node.js • Express.js • NestJS • FastAPI • Prisma • Supabase  
+Node.js • Express.js • NestJS • FastAPI 
 
 **Database & Storage:**  
 PostgreSQL • MySQL • MongoDB • Redis • Supabase  
