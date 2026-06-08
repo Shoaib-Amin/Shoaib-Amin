@@ -30,13 +30,14 @@ Docker • GitHub Actions • Render • Railway • AWS (basics)
 
 ---
 
-## 📂 Featured Projects
+## 🚀 Featured Projects
 
-| Project | Description | Stack |
-|----------|--------------|--------|
-| **Waltz** | A web application for generate email templates and landing pages via generative AI | ReactJS, FastAPI, Supabase |
-| **Seewithin** | A healthcare related web-application | React JS, NestJS, PostgreSQL |
-| **DevBlog** | A developer blog platform with Markdown-based posts and dynamic routing | Next.js, Node.js, MongoDB |
+| Project | Description | Tech Stack |
+|----------|-------------|------------|
+| [Loxala](https://loxala.com/) | Freelance marketplace with escrow payments | NextJS, Node.js, PostgreSQL, Stripe |
+| [WaltzAI](https://waltz-ai.com/) | AI-powered CRM platform | NextJS, FastAPI, PostgreSQL, OpenAI |
+| [SeeWithin](https://www.seewithin.co/) | AI-powered wellness and meditation platform providing personalized meditation journeys, guided reflections, journaling experiences, and user progress tracking. | React, Node.js, MongoDB, REST APIs |
+| [Artofyolo](https://artofyolo-staging.vercel.app/) | Location-based social application | React, Maps API, Node.js |
 
 ---
 
